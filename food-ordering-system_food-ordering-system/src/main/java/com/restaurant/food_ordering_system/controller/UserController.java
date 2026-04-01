@@ -15,7 +15,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/users")
-@CrossOrigin(origins = "http://localhost:3000")  // React dev server
+@CrossOrigin(origins = "*")  // React dev server
 public class UserController {
 
     @Autowired
