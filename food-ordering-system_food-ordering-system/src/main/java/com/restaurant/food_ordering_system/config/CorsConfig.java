@@ -11,6 +11,7 @@ public class CorsConfig implements WebMvcConfigurer {
         registry.addMapping("/api/**")
                 .allowedOrigins(
                     "https://food-app-frontend-sooty.vercel.app",
+                    "http://localhost:5173",
                     "http://localhost:5175",
                     "http://localhost:3000"
                 )
